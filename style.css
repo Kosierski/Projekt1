@@ -1,0 +1,137 @@
+/* --- A. RESET DOMYŚLNYCH TEKSTUR GRY --- */
+.border-image,
+[class*="interface-element-"][class*="-background"],
+.c-window__bottom-bar,
+.top.positioner .bg,
+.bottom.positioner .bg {
+    background-image: none !important;
+    background-color: transparent !important;
+}
+
+/* --- B. GŁÓWNE KOLUMNY I PASKI --- */
+.left-column.main-column,
+.right-column.main-column,
+.top.positioner,
+.bottom.positioner .bottom-panel-of-bottom-positioner {
+    background: var(--tm-bg) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* --- C. UNIWERSALNE OKNA (Zegar, Minutnik, Dziennik, Depozyt itp.) --- */
+.c-window.border-window {
+    background: var(--tm-bg) !important;
+    border: 1px solid var(--tm-accent) !important;
+    border-radius: var(--tm-radius) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6) !important;
+}
+
+.c-window .header-label {
+    background: var(--tm-bg-solid) !important;
+    border-bottom: 1px solid var(--tm-accent) !important;
+    border-radius: var(--tm-radius) var(--tm-radius) 0 0 !important;
+}
+
+.c-window .header-label .text {
+    color: var(--tm-accent) !important;
+    font-weight: bold !important;
+    text-shadow: none !important;
+}
+
+/* --- D. PRZYCISKI I WIDGETY --- */
+.button.green,
+.widget-button {
+    background: var(--tm-bg-solid) !important;
+    border: 1px solid var(--tm-accent) !important;
+    border-radius: var(--tm-radius) !important;
+    transition: filter 0.15s ease;
+}
+
+.button.green:hover,
+.widget-button:hover {
+    filter: brightness(1.25);
+}
+
+.button.green .label {
+    color: #ffffff !important;
+    text-shadow: none !important;
+}
+
+/* --- E. EKWIPUNEK I STATYSTYKI --- */
+.stats-wrapper,
+.inventory-grid-bg,
+.bags-navigation-bg {
+    background: rgba(0, 0, 0, 0.35) !important;
+    border: 1px solid rgba(255, 0, 0, 0.35) !important;
+    border-radius: var(--tm-radius) !important;
+}
+
+.eq-slot {
+    background-color: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 3px !important;
+}
+
+/* --- F. STYLE OKIENKA KONFIGURACYJNEGO --- */
+#tm-config-btn {
+    position: fixed;
+    bottom: 10px;
+    left: 320px;
+    z-index: 9999;
+    background: var(--tm-bg-solid);
+    color: var(--tm-accent);
+    border: 1px solid var(--tm-accent);
+    border-radius: var(--tm-radius);
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+}
+
+#tm-config-panel {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10000;
+    width: 260px;
+    background: var(--tm-bg-solid);
+    border: 1px solid var(--tm-accent);
+    border-radius: var(--tm-radius);
+    padding: 15px;
+    color: #eaeaea;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    display: none;
+}
+
+#tm-config-panel h3 {
+    margin: 0 0 12px 0;
+    color: var(--tm-accent);
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 6px;
+}
+
+.tm-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.tm-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.tm-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--tm-accent);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
